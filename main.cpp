@@ -1,22 +1,7 @@
-#include <iostream>
-#include <vector>
-#include <string>
-using namespace std;
-
-class Item {
-public:
-    string name;
-    int quantity;
-    double price;
-};
-
-int main() {
-    vector<Item> cart = {
-        {"Laptop", 1, 55000},
-        {"Mouse", 2, 800},
-        {"Keyboard", 1, 1500},
-        {"Headphones", 1, 2500}
-    };
-
-    return 0;
+void displayCart(const vector<Item>& cart) {
+    for (const auto& item : cart) {
+        cout << item.name << " "
+             << item.quantity << " "
+             << item.price << endl;
+    }
 }
